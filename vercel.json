@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "nicolaszapater-lamadrid-vs-orange-c.vercel.app" }],
+      "destination": "https://www.nicolaszapater-lamadrid-vs-orange-county-fl-swxv.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "nicolaszapater-lamadrid-vs-orange-c-virid.vercel.app" }],
+      "destination": "https://www.nicolaszapater-lamadrid-vs-orange-county-fl-swxv.com/:path*",
+      "permanent": true
+    }
+  ]
+}

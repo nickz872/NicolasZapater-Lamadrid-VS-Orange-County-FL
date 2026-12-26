@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.nicolaszapater-lamadrid-vs-orange-county-fl-swxv.com/sitemap.xml

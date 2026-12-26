@@ -1,9 +1,9 @@
 # NicolasZapater-Lamadrid-VS-Orange-County-FL
 
-Clickable prototype of a case website by Nicolas Zapater-Lamadrid.
+Personal case website by Nicolas Zapater-Lamadrid: https://www.nicolaszapater-lamadrid-vs-orange-county-fl-swxv.com
 
-The complaint shown is a draft. It has not been filed, and its statements are allegations that no court has ruled on. This site is not affiliated with Orange County or any court and does not give legal advice.
+This case has not been filed. The statements on the site are allegations that no court has ruled on. The site is not affiliated with Orange County or any court and does not give legal advice.
 
-The whole site is `index.html`. Open it in a browser; there is nothing to install or build.
+The site is a single static page, `index.html`, with `robots.txt`, `sitemap.xml` and `vercel.json` (redirects from the older vercel.app addresses). There is nothing to install or build.
 
-The contact form is a sample and does not send messages. The page asks search engines not to list it (`noindex`); remove that line from `index.html` to change this.
+The contact form is a sample and does not send messages yet.
